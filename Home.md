@@ -8,6 +8,6 @@ Seeds for "Whole Program" use cases to inform algebra design
 
 * [Galaxy Merger Trees](http://myria.cs.washington.edu/publications/MyMergerTree_DanaC_2014.pdf)
 
-* [Genomic Interval Task]
+* [[Genomic Interval Task]]
 
-* [Intel Retail Analytics and Profiling]
+* [[Intel Retail Analytics and Profiling]]
